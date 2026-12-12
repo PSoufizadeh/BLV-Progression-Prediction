@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "This citation identifies the project overview. Credit the original notebook repositories separately when citing code."
+title: "BLV status classification in cattle: research project overview"
+authors:
+  - name: "BLV study team"
+repository-code: "https://github.com/PSoufizadeh/BLV-Progression-Prediction"
+references:
+  - type: software
+    title: "BolADRB3-RF-CD"
+    authors:
+      - name: "arefafzali"
+    url: "https://github.com/arefafzali/BolADRB3-RF-CD"
+  - type: software
+    title: "BolADRB3-NN-CD"
+    authors:
+      - name: "arefafzali"
+    url: "https://github.com/arefafzali/BolADRB3-NN-CD"

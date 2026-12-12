@@ -1,0 +1,29 @@
+# Private study data
+data/
+*.[Xx][Ll][Ss]*
+*.csv
+*.tsv
+*.parquet
+
+# Results and trained models
+outputs/
+results/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.npy
+*.npz
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
